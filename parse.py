@@ -66,7 +66,7 @@ def parse():
                     output_file.write(line) ## continuing a single speake block
                     
 """
-Usage: python3 parse.py <filename>s
+Usage: python3 parse.py <filename>
 """
 if __name__ == "__main__":
     args = sys.argv
